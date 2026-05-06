@@ -1,0 +1,14 @@
+{
+  "frontend/src/App.tsx": "Main application component with TanStack Router setup, theme provider, and route definitions for all pages (Home, About, Team, Community, Resources).",
+  "frontend/src/components/Layout.tsx": "Layout wrapper component that renders the header, main content outlet, and footer for all pages.",
+  "frontend/src/components/Header.tsx": "Responsive navigation header with logo, menu items, mobile sheet menu, and active route highlighting.",
+  "frontend/src/components/Footer.tsx": "Footer component with logo, quick links, resources, social media icons, and caffeine.ai attribution.",
+  "frontend/src/pages/HomePage.tsx": "Home page with hero section, about section, key features cards, community statistics, and newsletter signup.",
+  "frontend/src/pages/AboutPage.tsx": "About page featuring mission, vision, core values, goals, and organization history sections.",
+  "frontend/src/pages/TeamPage.tsx": "Team page displaying team member profiles with photos, roles, bios, and LinkedIn links from backend or default data.",
+  "frontend/src/pages/CommunityPage.tsx": "Community page with benefits, guidelines, and contact form integrated with backend submission.",
+  "frontend/src/pages/ResourcesPage.tsx": "Resources page with documentation links, governance information, learning resources, and comprehensive FAQ accordion.",
+  "frontend/src/components/NewsletterSection.tsx": "Reusable newsletter subscription component with email input and backend integration.",
+  "frontend/src/hooks/useQueries.ts": "Custom React Query hooks for fetching team members, submitting contact forms, and newsletter subscriptions.",
+  "frontend/src/index.css": "Global styles with OKLCH color system featuring purple/blue primary colors and pink accent for both light and dark modes."
+}
